@@ -160,7 +160,7 @@ export function draw({ pool, mode = 'single', roster, pity, rng = { next: Math.r
     cost: drawCost(pool, resolvedMode, config),
     currency: pool.currency,
     rewards,
-    oddsUsed,
+    oddsUsed: usedOdds,
     probability: baseProbabilityTable(pool.odds, rarities),
   };
 }
